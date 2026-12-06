@@ -373,18 +373,6 @@ export function ContactSection({
               </button>
             </div>
 
-            {!isSupabaseConfigured && (
-              <div className="mb-5 flex items-start gap-2.5 border border-amber-400/25 bg-amber-400/[0.06] px-4 py-3 text-xs text-amber-200">
-                <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
-                <span>
-                  Supabase credentials (<code className="font-mono">VITE_SUPABASE_URL</code> /{' '}
-                  <code className="font-mono">VITE_SUPABASE_ANON_KEY</code>) are not configured in{' '}
-                  <code className="font-mono">.env</code>. Submissions require an active Supabase
-                  project and deployed Edge Functions.
-                </span>
-              </div>
-            )}
-
             {/* Honeypot hidden field for anti-spam */}
             <input
               type="text"
