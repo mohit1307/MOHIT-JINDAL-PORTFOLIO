@@ -18,14 +18,13 @@ import { ProjectShowcase } from './components/ProjectShowcase';
 import { ResumeModal } from './components/ResumeModal';
 import { ServicesSection } from './components/ServicesSection';
 import { SkillsGrid } from './components/SkillsGrid';
-import { TestimonialsSection } from './components/TestimonialsSection';
+import { WhyChooseMeSection } from './components/WhyChooseMeSection';
 import { BUDGET_OPTIONS } from './data/inquiry';
 import type { PricingTier, ProjectItem, ServiceItem } from './data/types';
 import { useAgencyData } from './hooks/useAgencyData';
 
 function PublicAgencySite() {
-  const { services, projects, categories, pricingPlans, testimonials, agencyProfile } =
-    useAgencyData();
+  const { services, projects, categories, pricingPlans, agencyProfile } = useAgencyData();
 
   const [activeCaseStudy, setActiveCaseStudy] = useState<ProjectItem | null>(null);
   const [resumeOpen, setResumeOpen] = useState(false);
@@ -103,7 +102,7 @@ function PublicAgencySite() {
           hourlyRateUsd={agencyProfile.agency_settings?.hourly_rate_usd ?? 35}
           onSelectPackage={handleSelectPackage}
         />
-        <TestimonialsSection testimonials={testimonials} />
+        <WhyChooseMeSection onHireClick={() => scrollToSection('contact')} />
         <ContactSection
           services={services}
           pricingPlans={pricingPlans}
