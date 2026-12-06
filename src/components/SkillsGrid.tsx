@@ -10,23 +10,10 @@ export function SkillsGrid() {
     <section id="skills" className="border-b border-white/[0.08]">
       <div className="mx-auto max-w-6xl border-x border-white/[0.08]">
         {/* Reference 1 Centered SKILLS... Header Row */}
-        <div className="flex flex-col items-center justify-between gap-2 border-b border-white/[0.08] px-6 py-6 sm:flex-row sm:px-10">
-          <span className="font-mono text-[11px] uppercase tracking-widest text-zinc-500">
-            // Technical Skills &amp; Stack
-          </span>
+        <div className="border-b border-white/[0.08] py-6 text-center">
           <h2 className="font-display text-xl font-bold tracking-[0.14em] text-zinc-100 uppercase sm:text-2xl">
             SKILLS...
           </h2>
-          <div className="flex items-center gap-3 font-mono text-[10px] text-zinc-400">
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              Demonstrated
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
-              Currently Learning
-            </span>
-          </div>
         </div>
 
         {/* Reference 1 Split Bento Grid */}
@@ -83,17 +70,12 @@ export function SkillsGrid() {
                 <span className="text-sm font-medium text-zinc-200 transition-colors group-hover:text-white">
                   {skill.name}
                 </span>
-                {skill.learning && (
-                  <span className="border border-amber-400/30 bg-amber-400/10 px-1.5 py-0.5 font-mono text-[9px] uppercase text-amber-300">
-                    Learning
-                  </span>
-                )}
               </div>
             ))}
           </div>
         </div>
 
-        {/* 6 Detailed Skill Domain Matrices (Demonstrated vs Learning Clearly Separated) */}
+        {/* 6 Detailed Skill Domain Matrices */}
         <div className="grid grid-cols-1 divide-y divide-white/[0.08] md:grid-cols-2 md:divide-x lg:grid-cols-3">
           {SKILL_CATEGORIES.map((group) => (
             <div key={group.id} className="bg-[#09090b] p-6 transition-colors hover:bg-[#0c0c10]">
@@ -104,18 +86,9 @@ export function SkillsGrid() {
                 {group.items.map((item) => (
                   <span
                     key={item.name}
-                    className={`inline-flex items-center gap-1.5 border px-2.5 py-1 font-mono text-[11px] ${
-                      item.learning
-                        ? 'border-amber-400/25 bg-amber-400/[0.07] text-amber-200'
-                        : 'border-white/[0.09] bg-zinc-950 text-zinc-300'
-                    }`}
+                    className="inline-flex items-center border border-white/[0.09] bg-zinc-950 px-2.5 py-1 font-mono text-[11px] text-zinc-300"
                   >
-                    <span>{item.name}</span>
-                    {item.learning && (
-                      <span className="text-[9px] uppercase tracking-wider text-amber-400">
-                        · learning
-                      </span>
-                    )}
+                    {item.name}
                   </span>
                 ))}
               </div>
