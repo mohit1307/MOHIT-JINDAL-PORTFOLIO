@@ -69,7 +69,7 @@ AS $$
   );
 $$;
 
--- Prevent self-elevation of profiles.role from non-admin / non-service contexts
+-- Prevent self-elevation of profiles.role from non-admin client API sessions
 CREATE OR REPLACE FUNCTION public.prevent_role_escalation()
 RETURNS trigger
 LANGUAGE plpgsql
@@ -78,7 +78,7 @@ SET search_path = public
 AS $$
 BEGIN
   IF NEW.role IS DISTINCT FROM OLD.role THEN
-    IF current_setting('role', true) <> 'service_role' AND NOT public.is_admin() THEN
+    IF current_user IN ('anon', 'authenticated') AND NOT public.is_admin() THEN
       RAISE EXCEPTION 'Unauthorized: role modification is restricted to administrators.';
     END IF;
   END IF;
