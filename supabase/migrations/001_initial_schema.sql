@@ -30,10 +30,11 @@ CREATE TABLE IF NOT EXISTS public.profiles (
   role text NOT NULL DEFAULT 'viewer' CHECK (role IN ('admin', 'editor', 'viewer')),
   avatar_url text,
   location text NOT NULL DEFAULT 'India',
-  github_url text DEFAULT 'https://github.com/mohitjindal-dev',
-  linkedin_url text DEFAULT 'https://linkedin.com/in/mohitjindal-dev',
-  instagram_url text DEFAULT 'https://instagram.com/mohitjindal.dev',
-  facebook_url text DEFAULT 'https://facebook.com/mohitjindal.dev',
+  github_url text DEFAULT 'https://github.com/mohit1307',
+  linkedin_url text DEFAULT 'https://www.linkedin.com/in/mohit-jindal-95819621b/',
+  instagram_url text DEFAULT 'https://www.instagram.com/codeand_tech?evlk=MTJxdnY3NHpqcWU3&utm_source=qr',
+  facebook_url text DEFAULT 'https://www.facebook.com/share/19ruCpyQsq/?mibextid=wwXIfr',
+  youtube_url text DEFAULT 'https://youtube.com/@codingwithmoji?si=PopqDHf7lKn7bryn',
   resume_url text,
   agency_settings jsonb NOT NULL DEFAULT jsonb_build_object(
     'studio_name', 'Mohit Jindal Web Studio',
@@ -42,7 +43,7 @@ CREATE TABLE IF NOT EXISTS public.profiles (
     'response_sla', 'Within 24 hours',
     'currency', 'USD',
     'hourly_rate_usd', 35,
-    'contact_email', 'mohitjindal.dev@gmail.com'
+    'contact_email', 'jindalm817@gmail.com'
   ),
   created_at timestamptz NOT NULL DEFAULT timezone('utc', now()),
   updated_at timestamptz NOT NULL DEFAULT timezone('utc', now())
@@ -392,6 +393,7 @@ RETURNS TABLE (
   linkedin_url text,
   instagram_url text,
   facebook_url text,
+  youtube_url text,
   resume_url text,
   agency_settings jsonb
 )
@@ -409,6 +411,7 @@ AS $$
     p.linkedin_url,
     p.instagram_url,
     p.facebook_url,
+    p.youtube_url,
     p.resume_url,
     p.agency_settings
   FROM public.profiles p

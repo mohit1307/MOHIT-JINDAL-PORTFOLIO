@@ -87,7 +87,7 @@ export function AdminLogin({ onSuccess, authError }: AdminLoginProps) {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="mohitjindal.dev@gmail.com"
+              placeholder="jindalm817@gmail.com"
               className="w-full border border-white/[0.12] bg-[#09090b] px-3.5 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-600 focus:border-zinc-200 focus:outline-none"
             />
           </div>

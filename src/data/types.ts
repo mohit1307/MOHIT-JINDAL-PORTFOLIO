@@ -166,6 +166,7 @@ export interface ProfileRecord {
   linkedin_url: string | null;
   instagram_url: string | null;
   facebook_url: string | null;
+  youtube_url: string | null;
   resume_url: string | null;
   agency_settings: AgencySettings;
 }

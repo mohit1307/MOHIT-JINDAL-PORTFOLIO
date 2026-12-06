@@ -1,8 +1,32 @@
-import { ArrowUpRight, Lock } from 'lucide-react';
+import { ArrowUpRight, Lock, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { FacebookIcon, GithubIcon, InstagramIcon, LinkedinIcon } from './TechIcon';
+import type { PublicAgencyProfile } from '../hooks/useAgencyData';
+import {
+  FacebookIcon,
+  GithubIcon,
+  InstagramIcon,
+  LinkedinIcon,
+  YoutubeIcon,
+} from './TechIcon';
 
-export function Footer() {
+interface FooterProps {
+  agencyProfile?: PublicAgencyProfile;
+}
+
+export function Footer({ agencyProfile }: FooterProps) {
+  const contactEmail = agencyProfile?.agency_settings?.contact_email || 'jindalm817@gmail.com';
+  const githubUrl = agencyProfile?.github_url || 'https://github.com/mohit1307';
+  const linkedinUrl =
+    agencyProfile?.linkedin_url || 'https://www.linkedin.com/in/mohit-jindal-95819621b/';
+  const facebookUrl =
+    agencyProfile?.facebook_url ||
+    'https://www.facebook.com/share/19ruCpyQsq/?mibextid=wwXIfr';
+  const youtubeUrl =
+    agencyProfile?.youtube_url || 'https://youtube.com/@codingwithmoji?si=PopqDHf7lKn7bryn';
+  const instagramUrl =
+    agencyProfile?.instagram_url ||
+    'https://www.instagram.com/codeand_tech?evlk=MTJxdnY3NHpqcWU3&utm_source=qr';
+
   return (
     <footer className="bg-[#09090b]">
       <div className="mx-auto max-w-6xl border-x border-white/[0.08] px-6 py-10 sm:px-10">
@@ -48,42 +72,65 @@ export function Footer() {
               </a>
             </div>
 
-            <div className="flex items-center gap-2.5">
+            {/* All 6 Required Contact & Social Icons */}
+            <div className="flex flex-wrap items-center gap-2">
               <a
-                href="https://github.com/mohitjindal-dev"
+                href={`mailto:${contactEmail}`}
+                title={`Email ${contactEmail}`}
+                aria-label={`Email Mohit Jindal at ${contactEmail}`}
+                className="flex h-8 w-8 items-center justify-center border border-white/[0.1] bg-zinc-950 text-zinc-400 transition-colors hover:border-white/30 hover:text-white"
+              >
+                <Mail className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href={githubUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
+                title="GitHub"
                 aria-label="GitHub"
                 className="flex h-8 w-8 items-center justify-center border border-white/[0.1] bg-zinc-950 text-zinc-400 transition-colors hover:border-white/30 hover:text-white"
               >
                 <GithubIcon className="h-3.5 w-3.5" />
               </a>
               <a
-                href="https://linkedin.com/in/mohitjindal-dev"
+                href={linkedinUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
+                title="LinkedIn"
                 aria-label="LinkedIn"
                 className="flex h-8 w-8 items-center justify-center border border-white/[0.1] bg-zinc-950 text-zinc-400 transition-colors hover:border-white/30 hover:text-white"
               >
                 <LinkedinIcon className="h-3.5 w-3.5" />
               </a>
               <a
-                href="https://instagram.com/mohitjindal.dev"
+                href={facebookUrl}
                 target="_blank"
-                rel="noreferrer"
-                aria-label="Instagram"
-                className="flex h-8 w-8 items-center justify-center border border-white/[0.1] bg-zinc-950 text-zinc-400 transition-colors hover:border-white/30 hover:text-white"
-              >
-                <InstagramIcon className="h-3.5 w-3.5" />
-              </a>
-              <a
-                href="https://facebook.com/mohitjindal.dev"
-                target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
+                title="Facebook"
                 aria-label="Facebook"
                 className="flex h-8 w-8 items-center justify-center border border-white/[0.1] bg-zinc-950 text-zinc-400 transition-colors hover:border-white/30 hover:text-white"
               >
                 <FacebookIcon className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href={youtubeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="YouTube"
+                aria-label="YouTube"
+                className="flex h-8 w-8 items-center justify-center border border-white/[0.1] bg-zinc-950 text-zinc-400 transition-colors hover:border-white/30 hover:text-white"
+              >
+                <YoutubeIcon className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href={instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Instagram"
+                aria-label="Instagram"
+                className="flex h-8 w-8 items-center justify-center border border-white/[0.1] bg-zinc-950 text-zinc-400 transition-colors hover:border-white/30 hover:text-white"
+              >
+                <InstagramIcon className="h-3.5 w-3.5" />
               </a>
             </div>
           </div>

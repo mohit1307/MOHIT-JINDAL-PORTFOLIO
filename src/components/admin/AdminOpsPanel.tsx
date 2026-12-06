@@ -36,6 +36,7 @@ export function AdminOpsPanel({
   const [linkedinUrl, setLinkedinUrl] = useState(profile?.linkedin_url ?? '');
   const [instagramUrl, setInstagramUrl] = useState(profile?.instagram_url ?? '');
   const [facebookUrl, setFacebookUrl] = useState(profile?.facebook_url ?? '');
+  const [youtubeUrl, setYoutubeUrl] = useState(profile?.youtube_url ?? '');
   const [resumeUrl, setResumeUrl] = useState(profile?.resume_url ?? '');
   const [studioName, setStudioName] = useState(
     profile?.agency_settings?.studio_name ?? 'Mohit Jindal Web Studio',
@@ -44,7 +45,7 @@ export function AdminOpsPanel({
     profile?.agency_settings?.availability_status ?? 'Available for Projects',
   );
   const [contactEmail, setContactEmail] = useState(
-    profile?.agency_settings?.contact_email ?? 'mohitjindal.dev@gmail.com',
+    profile?.agency_settings?.contact_email ?? 'jindalm817@gmail.com',
   );
   const [hourlyRateUsd, setHourlyRateUsd] = useState(
     String(profile?.agency_settings?.hourly_rate_usd ?? 35),
@@ -121,6 +122,7 @@ export function AdminOpsPanel({
         linkedin_url: linkedinUrl.trim() || null,
         instagram_url: instagramUrl.trim() || null,
         facebook_url: facebookUrl.trim() || null,
+        youtube_url: youtubeUrl.trim() || null,
         resume_url: resumeUrl.trim() || null,
         agency_settings: {
           ...profile.agency_settings,
@@ -386,6 +388,13 @@ export function AdminOpsPanel({
           placeholder="Facebook URL"
           value={facebookUrl}
           onChange={(e) => setFacebookUrl(e.target.value)}
+          className="border border-white/[0.12] bg-[#09090b] px-3 py-2 text-xs text-zinc-100"
+        />
+        <input
+          type="url"
+          placeholder="YouTube URL"
+          value={youtubeUrl}
+          onChange={(e) => setYoutubeUrl(e.target.value)}
           className="border border-white/[0.12] bg-[#09090b] px-3 py-2 text-xs text-zinc-100"
         />
       </div>

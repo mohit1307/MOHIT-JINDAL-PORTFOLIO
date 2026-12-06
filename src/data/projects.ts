@@ -12,8 +12,8 @@ export const PROJECTS: ProjectItem[] = [
       'An intelligent productivity application designed to help users manage schedules, track daily habits, and automatically reschedule missed tasks around fixed commitments.',
     image: '/projects/adaptive-habit.jpg',
     technologies: ['React', 'Node.js', 'Express.js', 'PostgreSQL', 'LLM APIs', 'AI Agents'],
-    liveUrl: 'https://github.com/mohitjindal-dev/adaptive-routine-system',
-    githubUrl: 'https://github.com/mohitjindal-dev/adaptive-routine-system',
+    liveUrl: 'https://github.com/mohit1307/adaptive-routine-system',
+    githubUrl: 'https://github.com/mohit1307/adaptive-routine-system',
     featured: true,
     caseStudy: {
       clientType: 'Flagship Full-Stack & AI Project',
@@ -46,8 +46,8 @@ export const PROJECTS: ProjectItem[] = [
       'A centralized campus placement portal helping students manage company opportunities, eligibility checks, application pipelines, and interview preparation resources.',
     image: '/projects/placement-platform.jpg',
     technologies: ['React', 'Node.js', 'Express.js', 'PostgreSQL'],
-    liveUrl: 'https://github.com/mohitjindal-dev/placement-intelligence-platform',
-    githubUrl: 'https://github.com/mohitjindal-dev/placement-intelligence-platform',
+    liveUrl: 'https://github.com/mohit1307/placement-intelligence-platform',
+    githubUrl: 'https://github.com/mohit1307/placement-intelligence-platform',
     featured: true,
     caseStudy: {
       clientType: 'Campus Placement & Career System',
@@ -80,8 +80,8 @@ export const PROJECTS: ProjectItem[] = [
       'A web application for uploading Excel spreadsheets, extracting structured datasets, generating interactive visual reports, and surfacing AI-assisted insights.',
     image: '/projects/excel-analytics.jpg',
     technologies: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Charting', 'AI APIs'],
-    liveUrl: 'https://github.com/mohitjindal-dev/excel-analytics-platform',
-    githubUrl: 'https://github.com/mohitjindal-dev/excel-analytics-platform',
+    liveUrl: 'https://github.com/mohit1307/excel-analytics-platform',
+    githubUrl: 'https://github.com/mohit1307/excel-analytics-platform',
     featured: true,
     caseStudy: {
       clientType: 'Data Visualization & Reporting Tool',
@@ -115,7 +115,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/projects/staygrid.jpg',
     technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
     liveUrl: 'https://staygrid-demo.vercel.app',
-    githubUrl: 'https://github.com/mohitjindal-dev/staygrid-booking',
+    githubUrl: 'https://github.com/mohit1307/staygrid-booking',
     caseStudy: {
       clientType: 'Full-Stack Marketplace Reference',
       timeline: '4 Weeks',
@@ -147,7 +147,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/projects/technisum.jpg',
     technologies: ['React.js', 'TypeScript', 'Tailwind CSS', 'REST API'],
     liveUrl: 'https://technisum-demo.vercel.app',
-    githubUrl: 'https://github.com/mohitjindal-dev/technisum-platform',
+    githubUrl: 'https://github.com/mohit1307/technisum-platform',
     caseStudy: {
       clientType: 'B2B Agency Web Presence',
       timeline: '3 Weeks',
@@ -179,7 +179,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/projects/pulsefit.jpg',
     technologies: ['React.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'REST API'],
     liveUrl: 'https://pulsefit-demo.vercel.app',
-    githubUrl: 'https://github.com/mohitjindal-dev/pulsefit-app',
+    githubUrl: 'https://github.com/mohit1307/pulsefit-app',
     caseStudy: {
       clientType: 'Interactive API Web App',
       timeline: '2 Weeks',

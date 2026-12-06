@@ -25,7 +25,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
     const resumeText = [
       'MOHIT JINDAL',
       'Full-Stack Developer | Backend Engineering | AI & Automation',
-      'Location: India | Email: mohitjindal.dev@gmail.com',
+      'Location: India | Email: jindalm817@gmail.com',
       '',
       'EDUCATION',
       `${EDUCATION.degree} — ${EDUCATION.specialization}`,
@@ -120,7 +120,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                 <MapPin className="h-3.5 w-3.5" /> India
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Mail className="h-3.5 w-3.5" /> mohitjindal.dev@gmail.com
+                <Mail className="h-3.5 w-3.5" /> jindalm817@gmail.com
               </span>
             </div>
           </div>

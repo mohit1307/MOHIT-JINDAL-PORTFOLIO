@@ -21,6 +21,7 @@ export interface PublicAgencyProfile {
   linkedin_url: string;
   instagram_url: string;
   facebook_url: string;
+  youtube_url: string;
   resume_url: string | null;
   agency_settings: AgencySettings;
 }
@@ -30,10 +31,11 @@ const DEFAULT_PROFILE: PublicAgencyProfile = {
   headline: 'Full-Stack Developer | Backend Engineering | AI & Automation',
   bio: '',
   location: 'India',
-  github_url: 'https://github.com/mohitjindal-dev',
-  linkedin_url: 'https://linkedin.com/in/mohitjindal-dev',
-  instagram_url: 'https://instagram.com/mohitjindal.dev',
-  facebook_url: 'https://facebook.com/mohitjindal.dev',
+  github_url: 'https://github.com/mohit1307',
+  linkedin_url: 'https://www.linkedin.com/in/mohit-jindal-95819621b/',
+  instagram_url: 'https://www.instagram.com/codeand_tech?evlk=MTJxdnY3NHpqcWU3&utm_source=qr',
+  facebook_url: 'https://www.facebook.com/share/19ruCpyQsq/?mibextid=wwXIfr',
+  youtube_url: 'https://youtube.com/@codingwithmoji?si=PopqDHf7lKn7bryn',
   resume_url: null,
   agency_settings: {
     studio_name: 'Mohit Jindal Web Studio',
@@ -42,7 +44,7 @@ const DEFAULT_PROFILE: PublicAgencyProfile = {
     response_sla: 'Within 24 hours',
     currency: 'USD',
     hourly_rate_usd: 35,
-    contact_email: 'mohitjindal.dev@gmail.com',
+    contact_email: 'jindalm817@gmail.com',
   },
 };
 

@@ -114,7 +114,7 @@ function PublicAgencySite() {
         />
       </main>
 
-      <Footer />
+      <Footer agencyProfile={agencyProfile} />
 
       <CaseStudyModal
         project={activeCaseStudy}

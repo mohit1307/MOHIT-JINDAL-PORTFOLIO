@@ -21,7 +21,7 @@ import {
 } from '../lib/supabase';
 import { validateContactInput, validateInquiryInput } from '../lib/validation';
 import { RevealBlock } from './MotionPrimitives';
-import { FacebookIcon, GithubIcon, InstagramIcon, LinkedinIcon } from './TechIcon';
+import { FacebookIcon, GithubIcon, InstagramIcon, LinkedinIcon, YoutubeIcon } from './TechIcon';
 
 export interface HireUsDraft {
   projectType: string;
@@ -90,7 +90,7 @@ export function ContactSection({
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const contactEmail =
-    agencyProfile.agency_settings?.contact_email || 'mohitjindal.dev@gmail.com';
+    agencyProfile.agency_settings?.contact_email || 'jindalm817@gmail.com';
 
   const handleCopyEmail = async () => {
     try {
@@ -245,6 +245,8 @@ export function ContactSection({
                 <div className="mt-2 flex items-center justify-between gap-2">
                   <a
                     href={`mailto:${contactEmail}`}
+                    title={`Send email to ${contactEmail}`}
+                    aria-label={`Send email to ${contactEmail}`}
                     className="inline-flex items-center gap-2 truncate text-xs font-medium text-zinc-100 hover:underline sm:text-sm"
                   >
                     <Mail className="h-4 w-4 shrink-0 text-zinc-400" />
@@ -270,12 +272,26 @@ export function ContactSection({
                 </div>
               </div>
 
-              {/* Social Links */}
+              {/* Social & Contact Links (All 6 Platforms) */}
               <div className="mt-4 grid grid-cols-2 gap-2.5">
                 <a
-                  href={agencyProfile.github_url || 'https://github.com/mohitjindal-dev'}
+                  href={`mailto:${contactEmail}`}
+                  title={`Email ${contactEmail}`}
+                  aria-label={`Email Mohit Jindal at ${contactEmail}`}
+                  className="flex items-center justify-between border border-white/[0.09] bg-[#0c0c10] px-3.5 py-2.5 text-xs font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
+                >
+                  <span className="inline-flex items-center gap-2">
+                    <Mail className="h-4 w-4" />
+                    Email
+                  </span>
+                  <ArrowRight className="h-3 w-3 text-zinc-500" />
+                </a>
+                <a
+                  href={agencyProfile.github_url || 'https://github.com/mohit1307'}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
+                  title="GitHub Profile"
+                  aria-label="Visit Mohit Jindal on GitHub"
                   className="flex items-center justify-between border border-white/[0.09] bg-[#0c0c10] px-3.5 py-2.5 text-xs font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
                 >
                   <span className="inline-flex items-center gap-2">
@@ -285,9 +301,14 @@ export function ContactSection({
                   <ArrowRight className="h-3 w-3 text-zinc-500" />
                 </a>
                 <a
-                  href={agencyProfile.linkedin_url || 'https://linkedin.com/in/mohitjindal-dev'}
+                  href={
+                    agencyProfile.linkedin_url ||
+                    'https://www.linkedin.com/in/mohit-jindal-95819621b/'
+                  }
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
+                  title="LinkedIn Profile"
+                  aria-label="Visit Mohit Jindal on LinkedIn"
                   className="flex items-center justify-between border border-white/[0.09] bg-[#0c0c10] px-3.5 py-2.5 text-xs font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
                 >
                   <span className="inline-flex items-center gap-2">
@@ -297,26 +318,53 @@ export function ContactSection({
                   <ArrowRight className="h-3 w-3 text-zinc-500" />
                 </a>
                 <a
-                  href={agencyProfile.instagram_url || 'https://instagram.com/mohitjindal.dev'}
+                  href={
+                    agencyProfile.facebook_url ||
+                    'https://www.facebook.com/share/19ruCpyQsq/?mibextid=wwXIfr'
+                  }
                   target="_blank"
-                  rel="noreferrer"
-                  className="flex items-center justify-between border border-white/[0.09] bg-[#0c0c10] px-3.5 py-2.5 text-xs font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
-                >
-                  <span className="inline-flex items-center gap-2">
-                    <InstagramIcon className="h-4 w-4" />
-                    Instagram
-                  </span>
-                  <ArrowRight className="h-3 w-3 text-zinc-500" />
-                </a>
-                <a
-                  href={agencyProfile.facebook_url || 'https://facebook.com/mohitjindal.dev'}
-                  target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
+                  title="Facebook Profile"
+                  aria-label="Visit Mohit Jindal on Facebook"
                   className="flex items-center justify-between border border-white/[0.09] bg-[#0c0c10] px-3.5 py-2.5 text-xs font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
                 >
                   <span className="inline-flex items-center gap-2">
                     <FacebookIcon className="h-4 w-4" />
                     Facebook
+                  </span>
+                  <ArrowRight className="h-3 w-3 text-zinc-500" />
+                </a>
+                <a
+                  href={
+                    agencyProfile.youtube_url ||
+                    'https://youtube.com/@codingwithmoji?si=PopqDHf7lKn7bryn'
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="YouTube Channel"
+                  aria-label="Visit Coding With Moji on YouTube"
+                  className="flex items-center justify-between border border-white/[0.09] bg-[#0c0c10] px-3.5 py-2.5 text-xs font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
+                >
+                  <span className="inline-flex items-center gap-2">
+                    <YoutubeIcon className="h-4 w-4" />
+                    YouTube
+                  </span>
+                  <ArrowRight className="h-3 w-3 text-zinc-500" />
+                </a>
+                <a
+                  href={
+                    agencyProfile.instagram_url ||
+                    'https://www.instagram.com/codeand_tech?evlk=MTJxdnY3NHpqcWU3&utm_source=qr'
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Instagram Profile"
+                  aria-label="Visit Code and Tech on Instagram"
+                  className="flex items-center justify-between border border-white/[0.09] bg-[#0c0c10] px-3.5 py-2.5 text-xs font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
+                >
+                  <span className="inline-flex items-center gap-2">
+                    <InstagramIcon className="h-4 w-4" />
+                    Instagram
                   </span>
                   <ArrowRight className="h-3 w-3 text-zinc-500" />
                 </a>

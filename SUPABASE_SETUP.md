@@ -32,14 +32,14 @@ Run the SQL files in order via **Supabase Dashboard -> SQL Editor** (or `npx sup
 ## 3. Disable Public Signups & Create Your Admin Account
 
 1. In Supabase Dashboard, go to **Authentication -> Sign In / Providers** and turn **Allow new users to sign up** **OFF** so public users cannot register accounts.
-2. Under **Authentication -> Users**, click **Add user -> Create new user** with your admin email and strong password.
+2. In **Authentication → Users**, click **Add user -> Create new user** with your admin email (`jindalm817@gmail.com`) and strong password.
 3. Promote that user to `admin` in **SQL Editor**:
 
 ```sql
 UPDATE public.profiles
 SET role = 'admin',
     full_name = 'Mohit Jindal'
-WHERE email = 'mohitjindal.dev@gmail.com';
+WHERE email = 'jindalm817@gmail.com';
 ```
 
 4. Sign in at `/admin` using that email and password.
