@@ -66,9 +66,10 @@ export function useAgencyData(): AgencyDataState {
   const [categories, setCategories] = useState<string[]>([
     'All',
     'Full-Stack & AI',
-    'Full-Stack',
+    'Web Solutions',
     'Data & Analytics',
-    'Web Apps',
+    'Full-Stack',
+    '3D & Creative AI',
   ]);
   const [pricingPlans, setPricingPlans] = useState<PricingTier[]>(PRICING_TIERS);
   const [testimonials, setTestimonials] = useState<TestimonialItem[]>(TESTIMONIALS);

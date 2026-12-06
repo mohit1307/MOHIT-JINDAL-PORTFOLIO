@@ -49,15 +49,21 @@ export interface ProjectItem {
   index: string;
   title: string;
   subtitle: string;
-  category: 'Full-Stack & AI' | 'Full-Stack' | 'Data & Analytics' | 'Web Apps';
-  status: 'In Development' | 'Planned' | 'Shipped';
+  category: string;
+  status: 'Live' | 'Client Work' | 'In Development' | 'Planned' | 'Shipped';
+  mediaType?: 'screenshot' | 'video';
   overview: string;
   image: string;
+  imageAlt?: string;
   technologies: string[];
-  liveUrl: string;
-  githubUrl: string;
+  liveUrl?: string;
+  githubUrl?: string;
+  videoUrl?: string;
+  youtubeId?: string;
+  primaryCtaLabel?: string;
+  highlights?: string[];
   featured?: boolean;
-  caseStudy: ProjectCaseStudy;
+  caseStudy?: ProjectCaseStudy;
 }
 
 export interface PricingTier {
