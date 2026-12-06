@@ -543,3 +543,33 @@ CREATE POLICY "testimonials_admin_all"
   ON public.testimonials FOR ALL
   USING (public.is_admin())
   WITH CHECK (public.is_admin());
+
+-- ============================================================================
+-- EXPLICIT SCHEMA & TABLE GRANTS (Row-Level Security enforces row access)
+-- ============================================================================
+GRANT USAGE ON SCHEMA public TO anon, authenticated;
+
+GRANT SELECT ON
+  public.services,
+  public.project_categories,
+  public.projects,
+  public.project_technologies,
+  public.pricing_plans,
+  public.testimonials
+TO anon, authenticated;
+
+GRANT SELECT, INSERT, UPDATE, DELETE ON
+  public.profiles,
+  public.services,
+  public.project_categories,
+  public.projects,
+  public.project_technologies,
+  public.pricing_plans,
+  public.inquiries,
+  public.inquiry_services,
+  public.proposals,
+  public.contacts,
+  public.testimonials
+TO authenticated;
+
+GRANT EXECUTE ON FUNCTION public.get_public_agency_profile() TO anon, authenticated;
